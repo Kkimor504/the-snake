@@ -1,6 +1,6 @@
 """Игра «Змейка», реализованная на Pygame."""
 
-From random import randint
+from random import randint
 
 import pygame
 
